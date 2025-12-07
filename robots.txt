@@ -1,8 +1,9 @@
 # robots.txt for KzooMakers
 
 User-agent: *
-Disallow:
-# Explicitly allow everything (same as empty Disallow)
+# Block calling-volunteers.html from being indexed
+Disallow: /calling-volunteers.html
+# Explicitly allow everything else
 Allow: /
 
 # HTML sitemap (for humans & crawlers)

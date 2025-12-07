@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+
+<!--
+ // FACEBOOK: https://www.facebook.com/KzooMakers/
+ // GITHUB: https://github.com/kzoomakers/website
+-->
+
+<html lang="en">
+<head>
+
+  <!-- Basic Page Needs
+  ================================================== -->
+  <meta charset="utf-8">
+  <title>Kzoo Makers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&amp;family=Emilys+Candy&amp;family=Inter:wght@400;500;600;700&amp;family=Permanent+Marker&amp;display=swap" rel="stylesheet">
+
+  <!-- Mobile Specific Metas
+  ================================================== -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Kalamazoo Makerspace - Community workshop in Kalamazoo, MI offering wood shop, metal shop, laser cutting, 3D printing, welding, and fabrication tools. Join our 501(c)(3) nonprofit makerspace for DIY projects, prototyping, and collaborative making. Equipment training, membership access, and community events available.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Favicon -->
+  <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png" />
+
+  <!-- CSS
+  ================================================== -->
+  <!-- Themefisher Icon font -->
+  <link rel="stylesheet" href="plugins/themefisher-font/style.css">
+  <!-- bootstrap.min css -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <!-- Lightbox.min css -->
+  <link rel="stylesheet" href="plugins/lightbox2/css/lightbox.min.css">
+  <!-- animation css -->
+  <link rel="stylesheet" href="plugins/animate/animate.css">
+  <!-- Slick Carousel -->
+  <link rel="stylesheet" href="plugins/slick/slick.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    h1[data-duration-in] {
+      font-family: 'Caveat', cursive;
+      font-size: 75px;
+    }
+    
+    /* Apply Emilys Candy font to specific section headings */
+    .what-is-makerspace h2,
+    .about-2 h2,
+    .service-2 h2,
+    .wanna-tour h2,
+    .hours-section h2,
+    .blog h2 {
+      font-family: 'Emilys Candy', cursive;
+      font-size: 38px;
+    }
+    
+    /* Make question mark image smaller on mobile */
+    @media (max-width: 768px) {
+      .what-is-makerspace img {
+        max-width: 60%;
+        margin: 0 auto;
+        display: block;
+      }
+    }
+    
+    /* Tighten spacing between "How our makerspace works" title and content */
+    .about-2 .title {
+      margin-bottom: 20px;
+    }
+  </style>
+
+  <style>
+    html,
+    body {
+      padding: 0;
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      /* Allow page to scroll while keeping a clean layout */
+      overflow-x: hidden;
+    }
+
+    body {
+      background: url('images/rainbow-bg.jpg') center center / cover no-repeat fixed;
+      font-family: 'Ubuntu', sans-serif;
+      color: #121212;
+    }
+
+    .hero-loader-section {
+      position: relative;
+      min-height: 100vh;
+    }
+
+    .loader {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 480px;
+      height: 480px;
+      margin: -240px 0 0 -240px;
+    }
+
+    .loader h1 {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      line-height: 420px;
+      text-align: center;
+      font-size: 38px;
+      color: #000000;
+      font-family: 'Emilys Candy', cursive;
+      font-weight: 400;
+    }
+  </style>
+
+  <style>
+    /* Make all text black on this page */
+    body,
+    p,
+    h1, h2, h3, h4, h5, h6,
+    .title p,
+    .client-details p,
+    .checklist li {
+      color: #000000 !important;
+    }
+    
+    /* White text for the visionary statement section due to contrast */
+    .call-to-action-2 h2 {
+      color: #ffffff !important;
+    }
+    
+    /* Background images for call-to-action sections */
+    .call-to-action-2 {
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    
+    /* Empty room section background */
+    #empty-room-section {
+      background-image: url('/images/volunteer-talks/emptyroom.jpg');
+    }
+    
+    /* Volunteer hands section background with dark overlay */
+    #volunteer-hands-section {
+      background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('/images/volunteer-talks/volunteer-hands.jpg');
+    }
+    
+    /* Pennies section background with dark overlay */
+    #pennies-section {
+      background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('/images/volunteer-talks/pennies.jpg');
+    }
+    
+    /* Sunny gradient background for Ready to help section */
+    .about-2 {
+      background: linear-gradient(135deg, #FFF9E6 0%, #FFE5B4 25%, #FFDAB9 50%, #FFE4B5 75%, #FFF8DC 100%);
+    }
+  </style>
+
+</head>
+<body id="body">
+
+  <!--
+  Start Preloader
+  ==================================== -->
+  <div id="preloader">
+    <div class='preloader'>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+  <!--
+  End Preloader
+  ==================================== -->
+
+<!--
+Fixed Navigation
+==================================== -->
+<header class="navigation fixed-top">
+  <!-- Navigation will be dynamically loaded by navbar.js -->
+</header>
+<!--
+End Fixed Navigation
+==================================== -->
+
+<section class="hero-loader-section">
+  <div class="loader">
+    <canvas width="480" height="480" id="loader"></canvas>
+    <h1>We need YOUR help</h1>
+  </div>
+</section>
+
+
+<!--
+Visionary Statement
+==================================== -->
+<section class="call-to-action-2 section" id="empty-room-section">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12 text-center">
+				<h2>A makerspace without volunteers is... <b></b>just an empty room..</h2>
+			</div>
+		</div> 		<!-- End row -->
+	</div>   	<!-- End container -->
+</section>   <!-- End section -->
+
+<!--
+Call to action
+==================================== -->
+<section class="what-is-makerspace section">
+	<div class="container">
+		<div class="row justify-content-center">
+			<!-- section title -->
+			<div class="col-lg-8">
+				<div class="title text-center">
+					<div class="border"></div>
+					<h2>Problem Statement</h2>
+					<div class="border"></div>
+
+					<p>Lacking committed volunteers we cannot sustain the classes and workshops we need to keep the doors open. Memberships fees alone can’t absorb the rising costs of equipment maintenance, rent, insurance, and utilities. If members don’t step in to design, teach, and support programming, the revenue that funds the space disappears, and with it the space itself.</p>
+					<br>
+
+					<p>Our recent move into a new building was part necessity, part attempt at giving the makerspace a much-needed facelift. With the passing of Mike Cunningham, the transition became unavoidable. That relocation came with substantial, immediate costs: expensive repairs, critical electrical upgrades, and foundational work required just to open the doors. These were not optional expenses; they were the price of survival.</p>
+					<br>
+
+					<p>Trouble finding committed volunteers is not new. From the beginning it has been a struggle to form a grassroots effort around community building and fundraising to keep the doors open, but now the need is more acute than ever. Sustaining operations at this scale cannot happen without meaningful participation from the people who use the space.</p>
+					<br>
+
+					<p>The situation is simple: either volunteers build the community and educational backbone that pays for our overhead, or we accept shrinking hours, fewer tools, and eventually closure. Volunteers are not “nice to have”; they are the only reason this place has existed thus far.</p>
+
+				</div>
+			</div>
+			<!-- /section title -->
+		</div>
+	</div> <!-- End container -->
+</section> <!-- End section -->
+
+<!--
+Visionary Statement
+==================================== -->
+<section class="call-to-action-2 section" id="volunteer-hands-section">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12 text-center">
+				<h2>Don't wait for someone else. Be the reason we thrive!</h2>
+			</div>
+		</div> 		<!-- End row -->
+	</div>   	<!-- End container -->
+</section>   <!-- End section -->
+
+
+<section class="what-is-makerspace section">
+	<div class="container">
+		<div class="row justify-content-center">
+			<!-- section title -->
+			<div class="col-lg-8">
+				<div class="title text-center">
+					<div class="border"></div>
+					<h2>What We Need</h2>
+					<div class="border"></div>
+
+					<p>The only viable path forward is to rebuild our workshop and class pipeline through consistent, member-driven effort. These programs are the financial engine of the makerspace. Class fees keep the lights on, cover rising overhead, and provide stability that memberships alone cannot. Because this is a volunteer-run organization, the work cannot become a transactional job without triggering OSHA compliance, workers’ compensation requirements, and administrative burdens that would strain the organization past its limits. Contributions must come from members who choose to support the space because they understand what is at stake and they recognize that without their involvement the space cannot evolve, improve, or survive. They contribute because they see the value of a place where skills are shared, tools are accessible, and creativity is possible through collective effort.</p>
+					<br>
+					<p>We must also reach the broader Kalamazoo community. Workshops and classes are the most effective way to bring new people into the space and show them that we exist. Visibility drives everything: member growth, tool donations, and the credibility needed to sustain 501(c)(3) program funding. Word of mouth remains our strongest growth engine, and every successful workshop amplifies it. Without that outward-facing activity, the makerspace becomes invisible, and invisible organizations do not survive.</p>
+					<br>
+					<p>The solution requires members to step forward, take ownership, and create the programming that will carry the space forward. The space exists because people have chosen to support it; it will continue only if that choice continues.</p>
+
+				</div>
+			</div>
+			<!-- /section title -->
+		</div>
+	</div> <!-- End container -->
+</section> <!-- End section -->
+
+
+<!--
+Visionary Statement
+==================================== -->
+<section class="call-to-action-2 section" id="pennies-section">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-12 text-center">
+				<h2>Without volunteers, you couldn't have signed up. Step up, pay it forward.</h2>
+			</div>
+		</div> 		<!-- End row -->
+	</div>   	<!-- End container -->
+</section>   <!-- End section -->
+
+
+<!--
+Start Offerings Section
+==================================== -->
+<section class="service-2 section">
+	<div class="container">
+	  <div class="row justify-content-center">
+  
+		<div class="col-lg-6">
+		  <!-- section title -->
+		  <div class="title text-center">
+			<h2>How can you volunteer?</h2>
+			<h4>Get inspired, click on an image to see the description around how it helps.</h4>
+			<div class="border"></div>
+		  </div>
+		  <!-- /section title -->
+		</div>
+	  </div>
+	  <div class="row">
+	 <div class="col-md-12">
+	   <div class="gallery-container">
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#outreachModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/community-outreach-booths.jpg" alt="Community Outreach  / Public Evanglalism" class="img-fluid">
+	  	<figcaption>Community Outreach / Public Evanglalism</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#equipmentClassModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/equipment-operating-classes.jpg" alt="Equipment Classes" class="img-fluid">
+	  	<figcaption>Equipment Safety Classes For The Public</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#lecturesModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/lectures-and-technical-talks.jpg" alt="Lectures on a tech topic" class="img-fluid">
+	  	<figcaption>Lectures on a tech topic</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#meetupHostModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/makers-guild-meetup-hosts.jpeg" alt="Kalamazoo Makers Network Meetup Hosts" class="img-fluid">
+	  	<figcaption>Kalamazoo Makers Network Meetup Hosts</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#showTellModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/show-and-tell-groups.jpg" alt="People Bringing their projects to makers network meetups" class="img-fluid">
+	  	<figcaption>Bringing your projects to makers network meetups</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#craftingModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/teach-people-to-knit.avif" alt="Crafting Classes" class="img-fluid">
+	  	<figcaption>Classes To Incubate Crafting Skills</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#stemKidsModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/kids-arduino.jpeg" alt="STEM Workshops for kids" class="img-fluid">
+	  	<figcaption>STEM Workshops for kids</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#roboticsModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/kids-robotics-club.jpg" alt="Kids Robotic Club" class="img-fluid">
+	  	<figcaption>Kids Robotics Club</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#rocketryModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/rocket-building-classes.jpg" alt="Amateur Rocket Building Class" class="img-fluid">
+	  	<figcaption>Amateur Rocket Building / Start a Tripoli Chapter</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#craftFairsModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/promote-us-at-craft-fairs.jpg" alt="Promote us at Craft Fairs" class="img-fluid">
+	  	<figcaption>Promote us at Craft Fairs</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#laserClassModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/host-a-laser-class.webp" alt="Host a laser crafting class" class="img-fluid">
+	  	<figcaption>Host a laser crafting class</figcaption>
+	    </a>
+	  </figure>
+	  <figure class="polaroid">
+	    <a href="#" data-toggle="modal" data-target="#printingClassModal" style="text-decoration: none; color: inherit; display: block;">
+	  	<img src="images/volunteer-talks/3d-printing-class.webp" alt="Host 3D Printing Class" class="img-fluid">
+	  	<figcaption>Host 3D Printing Demonstration</figcaption>
+	    </a>
+	  </figure>
+	   </div>
+	 </div>
+	  </div> <!-- End row -->
+	  
+	  <!-- Modals -->
+	  
+	  <!-- Community Outreach Modal -->
+	  <div class="modal fade" id="outreachModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Community Outreach & Public Evangelism</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Without visibility, the makerspace becomes invisible. Invisible organizations don't survive. Every booth, every conversation, every flyer handed out is a lifeline.</p>
+	    <p><strong>The Win:</strong> You bring new members through the door. New members mean more class participants, more tool donations, more word-of-mouth growth. You become the reason someone discovers their creative potential.</p>
+	    <p><strong>What You'll Do:</strong> Staff booths at community events, farmers markets, and festivals. Share what we do. Hand out flyers. Answer questions. Be the friendly face that says "yes, this place is for you too."</p>
+	    <p><strong>The Impact:</strong> One conversation can lead to a new member. One new member can lead to ten more through their network. You're not just promoting—you're building the foundation that keeps our doors open.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Equipment Safety Classes Modal -->
+	  <div class="modal fade" id="equipmentClassModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Equipment Safety Classes</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Class fees are the financial engine that keeps the lights on. Without classes, there's no revenue. Without revenue, there's no makerspace.</p>
+	    <p><strong>The Win:</strong> You teach one safety class and generate immediate income while certifying members to use equipment independently. Your class creates a ripple effect—certified members use tools more, stay engaged longer, and tell others about their experience.</p>
+	    <p><strong>What You'll Do:</strong> Teach safe operation of table saws, mills, lathes, welders, or other equipment. Create repeatable curriculum so others can teach it too. Turn your expertise into sustainable programming.</p>
+	    <p><strong>The Impact:</strong> Safety classes are our most requested offerings. You're not just teaching—you're creating the revenue stream that pays rent, insurance, and utilities. You're literally keeping the doors open.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Technical Lectures Modal -->
+	  <div class="modal fade" id="lecturesModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Technical Lectures & Talks</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Lectures bring people through the door who might never have considered joining. They see the space, meet the community, and realize "this is where I belong."</p>
+	    <p><strong>The Win:</strong> You share knowledge you already have while attracting new audiences. Lecture attendees become class participants. Class participants become members. Members become volunteers. The cycle continues because you started it.</p>
+	    <p><strong>What You'll Do:</strong> Present on topics you're passionate about—electronics, inkscape, CAD design, metalworking techniques, home astronomy, fabrication methods. Make it accessible. Make it engaging. Make people want to come back.</p>
+	    <p><strong>The Impact:</strong> Every lecture is a recruitment event disguised as education. You're not just teaching—you're showing people why this space matters and why they should be part of it.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Meetup Hosts Modal -->
+	  <div class="modal fade" id="meetupHostModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Kalamazoo Makers Network Meetup Hosts</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Regular meetups create community. Community creates loyalty. Loyalty creates sustainability. Without consistent gatherings, we're just a really boring room with tools.</p>
+	    <p><strong>The Win:</strong> You facilitate connections that turn casual visitors into committed members. Meetups generate word-of-mouth marketing that no advertising budget could buy. You become the glue that holds the community together.</p>
+	    <p><strong>What You'll Do:</strong> Host monthly or bi-weekly meetups around specific interests—woodworking, electronics, 3D printing, whatever you're passionate about. Create a welcoming space. Encourage sharing. Build relationships.</p>
+	    <p><strong>The Impact:</strong> Meetups are the heartbeat of the makerspace. They keep people coming back. They create the social fabric that makes this more than just a workshop—it becomes a community worth fighting for.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Show and Tell Modal -->
+	  <div class="modal fade" id="showTellModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Bring Your Projects to Meetups</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Your projects inspire others. Inspiration drives engagement. Engagement drives membership. It's that simple.</p>
+	    <p><strong>The Win:</strong> You show up with something you made and suddenly you're the reason someone else decides to try. Your project becomes proof that "yes, I can do this too." That person becomes a member. That member tells their friends. The cycle continues.</p>
+	    <p><strong>What You'll Do:</strong> Bring your finished projects, works-in-progress, or spectacular failures to meetups. Share what you learned. Answer questions. Be the example that makes making feel accessible.</p>
+	    <p><strong>The Impact:</strong> Show-and-tell moments create the culture that makes people want to join. You're not just sharing a project—you're demonstrating why this community is worth being part of.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Crafting Classes Modal -->
+	  <div class="modal fade" id="craftingModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Crafting Skills Classes</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Crafting classes attract audiences who might never walk into a "makerspace." They discover us through knitting, sewing, or jewelry-making, then stay for everything else.</p>
+	    <p><strong>The Win:</strong> You teach a skill you love while generating class revenue and expanding our reach into new communities. Crafters become members. Members use other tools. The space grows because you opened a new door.</p>
+	    <p><strong>What You'll Do:</strong> Teach knitting, crocheting, sewing, embroidery, jewelry-making, or any fiber/craft skill. Create beginner-friendly projects. Make it social. Make it fun. Make people want to come back.</p>
+	    <p><strong>The Impact:</strong> Crafting classes diversify our programming and prove we're not just for "tech people." You're expanding who feels welcome here, and that expansion is survival.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- STEM Kids Modal -->
+	  <div class="modal fade" id="stemKidsModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">STEM Workshops for Kids</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Kids' workshops bring parents through the door. Parents see the space, see the value, and become members. Plus, youth programming strengthens our 501(c)(3) status and opens grant opportunities. More public charity grants means less pressure to generate revenue.</p>
+	    <p><strong>The Win:</strong> You teach one Arduino workshop and create a pipeline of future makers while generating immediate revenue and long-term family memberships. Parents who bring kids for classes often stay to work on their own projects.</p>
+	    <p><strong>What You'll Do:</strong> Lead hands-on STEM workshops—Arduino basics, simple circuits, coding fundamentals, basic robotics. Make it age-appropriate. Make it exciting. Make kids want to build things.</p>
+	    <p><strong>The Impact:</strong> Youth programming is a revenue generator and a community builder. You're creating the next generation of makers while keeping the current space alive.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Robotics Club Modal -->
+	  <div class="modal fade" id="roboticsModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Kids Robotics Club</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> A robotics club creates recurring revenue through monthly memberships while establishing us as a serious STEM education provider. It's sustainable programming that pays for itself.</p>
+	    <p><strong>The Win:</strong> You start a club that meets regularly, generates consistent income, attracts grant funding, and brings families into the space week after week. One club can support multiple overhead costs.</p>
+	    <p><strong>What You'll Do:</strong> Organize and lead a youth robotics club—FIRST Lego League, VEX, or custom curriculum. Meet weekly or bi-weekly. Build robots. Compete if possible. Create a team culture.</p>
+	    <p><strong>The Impact:</strong> Robotics clubs are visibility machines. They get media coverage, attract sponsors, and prove our educational value. You're not just teaching kids—you're creating the credibility that keeps the space funded.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Rocketry Modal -->
+	  <div class="modal fade" id="rocketryModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Amateur Rocketry / Tripoli Chapter</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Rocketry is spectacular. It gets attention. Attention brings people. People bring memberships. Plus, starting a Tripoli chapter establishes us as a serious technical organization.</p>
+	    <p><strong>The Win:</strong> You create unique programming that no other local organization offers. Rocket launches become events that generate media coverage, attract new members, and prove we're doing something special.</p>
+	    <p><strong>What You'll Do:</strong> Lead rocket-building workshops. Organize launch events. Start a local Tripoli chapter if you're certified. Teach propulsion basics, aerodynamics, and safety. Make it accessible to beginners.</p>
+	    <p><strong>The Impact:</strong> Rocketry workshops are memorable. People talk about them. They share photos. They bring friends. You're creating the kind of programming that makes the makerspace impossible to ignore.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Craft Fairs Modal -->
+	  <div class="modal fade" id="craftFairsModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Promote Us at Craft Fairs</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Craft fairs reach audiences we'd never reach otherwise—people who make things but don't know makerspaces exist. Every conversation is a potential member.</p>
+	    <p><strong>The Win:</strong> You're already going to craft fairs selling your stuff. Now you bring flyers, business cards, and stories about how you made it at the space. You turn your hobby into recruitment. Zero extra time, maximum impact.</p>
+	    <p><strong>What You'll Do:</strong> Bring promotional materials to craft fairs you attend. Talk about the space when people ask about your work. Hand out flyers. Invite people to visit. Be the ambassador we need.</p>
+	    <p><strong>The Impact:</strong> Craft fair promotion costs nothing but reaches exactly the people who would benefit from membership. You're fishing where the fish are, and every catch helps us survive.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- Laser Crafting Class Modal -->
+	  <div class="modal fade" id="laserClassModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Host a Laser Crafting Class</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> Laser are one of our most popular offerings. They generate consistent revenue, attract diverse audiences, and showcase our most impressive equipment. They're a proven winner.</p>
+	    <p><strong>The Win:</strong> You teach people to make custom signs, jewelry, gifts, or art pieces. They pay for the class. They tell their friends. They come back for more. You've created a revenue stream that sustains the space.</p>
+	    <p><strong>What You'll Do:</strong> Design beginner-friendly laser projects—coasters, ornaments, signs, jewelry. Teach design basics and safe operation. Make it achievable in one session. Send people home with something they're proud of.</p>
+	    <p><strong>The Impact:</strong> Laser classes fill fast and generate immediate income. You're not just teaching—you're creating the financial stability that keeps equipment maintained and doors open.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	  
+	  <!-- 3D Printing Demo Modal -->
+	  <div class="modal fade" id="printingClassModal" role="dialog">
+	 <div class="modal-dialog">
+	   <div class="modal-content">
+	  <div class="modal-header">
+	    <button type="button" class="close" data-dismiss="modal">&times;</button>
+	    <h4 class="modal-title">Host 3D Printing Demonstrations</h4>
+	  </div>
+	  <div class="modal-body">
+	    <p><strong>Why This Matters:</strong> 3D printing fascinates people. Demonstrations bring curious visitors who become paying class participants who become members. It's a proven conversion funnel.</p>
+	    <p><strong>The Win:</strong> You run a demo or intro class that demystifies 3D printing. Attendees see it's accessible. They sign up for advanced classes. They buy memberships to use printers independently. You've created a maker journey that grows our community.</p>
+	    <p><strong>What You'll Do:</strong> Host demonstrations or intro classes on 3D printing basics—design fundamentals, slicing software, printer operation. Make it hands-on. Let people watch prints happen. Answer questions. Remove the intimidation factor.</p>
+	    <p><strong>The Impact:</strong> 3D printing classes create a pipeline from curiosity to membership. You're not just demonstrating technology—you're converting interest into the financial support that keeps the space alive.</p>
+	  </div>
+	  <div class="modal-footer">
+	    <button type="button" class="btn btn-main" data-dismiss="modal">I'm Interested</button>
+	    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+	  </div>
+	   </div>
+	 </div>
+	  </div>
+	</div> <!-- End container -->
+  </section> <!-- End section -->
+  
+<!--
+Start About Section
+==================================== -->
+<section class="about-2 section" id="about">
+	<div class="container">
+		<div class="row justify-content-center">
+			<!-- section title -->
+			<div class="col-lg-6">
+				<div class="title text-center">
+					<h2>Ready to help?</h2>
+					<div class="border"></div>
+				</div>
+			</div>
+			<!-- /section title -->
+		</div>
+
+		<div class="row">
+
+			<div class="col-md-6 mb-4 mb-md-0">
+				<img loading="lazy" src="images/clipart/bulb.webp" class="img-fluid" alt="">
+			</div>
+			<div class="col-md-6">
+				<ul class="checklist">
+					<li>We can't offer any compensation, but we might be able to offer some scwhag to volunteers to show thanks.</li>
+          <li>Commit to designing or teaching at least one workshop or class per quarter.</li>
+          <li>Help develop repeatable class materials so new instructors can step in without starting from scratch.</li>
+          <li>Assist with setup, teardown, and basic shop readiness before and after events.</li>
+          <li>Promote classes through your networks — word of mouth is one of our strongest growth tools.</li>
+          <li>Identify gaps in our workshop offerings and propose new classes that attract Kalamazoo on eventbite, meetup, and discover kalamazoo.</li>
+          <li>Support outreach efforts that bring new members, donations, and visibility into the makerspace.</li>
+        </ul>
+				</ul>
+				<a href="#" class="btn btn-main mt-20">I'm willing to help</a>
+			</div>
+		</div> <!-- End row -->
+	</div> <!-- End container -->
+</section> <!-- End section -->
+
+
+<footer id="footer" class="bg-one">
+  <!-- Footer will be dynamically loaded by footer.js -->
+</footer> <!-- end footer -->
+
+
+<!-- end Footer Area
+========================================== -->
+<!-- 
+    Essential Scripts
+    =====================================-->
+<!-- Main jQuery -->
+<script src="plugins/jquery/jquery.min.js"></script>
+
+<!-- Bootstrap4 -->
+<script src="plugins/bootstrap/bootstrap.min.js"></script>
+<!-- Parallax -->
+<script src="plugins/parallax/jquery.parallax-1.1.3.js"></script>
+<!-- lightbox -->
+<script src="plugins/lightbox2/js/lightbox.min.js"></script>
+<!-- Owl Carousel -->
+<script src="plugins/slick/slick.min.js"></script>
+<!-- filter -->
+<script src="plugins/filterizr/jquery.filterizr.min.js"></script>
+<!-- Smooth Scroll js -->
+<script src="plugins/smooth-scroll/smooth-scroll.min.js"></script>
+<!-- Google Map -->
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCcABaamniA6OL5YvYSpB3pFMNrXwXnLwU"></script>
+<script src="plugins/google-map/gmap.js"></script>
+
+<!-- Dynamic Navigation -->
+<script src="dynamic/js/navbar.js"></script>
+
+<!-- Dynamic Footer -->
+<script src="dynamic/js/footer.js"></script>
+
+<!-- Dynamic Counters -->
+<script src="dynamic/js/counters.js"></script>
+
+<!-- Dynamic Hours -->
+<script src="dynamic/js/hours.js"></script>
+
+<!-- Dynamic Blog Posts -->
+<script src="js/blog.js"></script>
+
+<!-- Custom js -->
+<script src="js/script.js"></script>
+
+<script>
+  // Heart-shaped particle loader (page-local, no globals)
+  (function Loadr(id) {
+    const max_size = 24;
+    const max_particles = 1500;
+    const min_vel = 20;
+    const max_generation_per_frame = 50;
+
+    var canvas = document.getElementById(id);
+    if (!canvas || !canvas.getContext) {
+      return;
+    }
+
+    var ctx = canvas.getContext('2d');
+    var height = canvas.height;
+    var center_y = height / 2;
+    var width = canvas.width;
+    var center_x = width / 2;
+    var particles = [];
+    var last = Date.now(), now = 0;
+    var dt = 0;
+
+    function isInsideHeart(x, y) {
+      x = ((x - center_x) / (center_x)) * 1.4;
+      y = ((y - center_y) / (center_y)) * -1.4;
+      var x2 = x * x;
+      var y2 = y * y;
+      return (Math.pow((x2 + y2 - 1), 3) - (x2 * (y2 * y))) < 0;
+    }
+
+    function random(size, freq) {
+      var val = 0;
+      var iter = freq;
+      do {
+        size /= iter;
+        iter += freq;
+        val += size * Math.random();
+      } while (size >= 1);
+      return val;
+    }
+
+    function Particle() {
+      var x = center_x;
+      var y = center_y;
+      var size = ~~random(max_size, 2.4);
+      var x_vel = ((max_size + min_vel) - size) / 2 - (Math.random() * ((max_size + min_vel) - size));
+      var y_vel = ((max_size + min_vel) - size) / 2 - (Math.random() * ((max_size + min_vel) - size));
+      var nx = x;
+      var ny = y;
+      var a = 0.05 * size;
+      var r, g, b;
+
+      this.draw = function () {
+        r = ~~(255 * (x / width));
+        g = ~~(255 * (1 - (y / height)));
+        b = ~~(255 - r);
+        ctx.fillStyle = 'rgba(' + r + ',' + g + ',' + b + ',' + a + ')';
+        ctx.beginPath();
+        ctx.arc(x, y, size, 0, Math.PI * 2, true);
+        ctx.closePath();
+        ctx.fill();
+      };
+
+      this.move = function (dt) {
+        nx += x_vel * dt;
+        ny += y_vel * dt;
+
+        if (!isInsideHeart(nx, ny)) {
+          if (!isInsideHeart(nx, y)) {
+            x_vel *= -1;
+            return;
+          }
+          if (!isInsideHeart(x, ny)) {
+            y_vel *= -1;
+            return;
+          }
+          var tmp = x_vel;
+          x_vel = -1 * y_vel;
+          y_vel = -1 * tmp;
+          return;
+        }
+
+        x = nx;
+        y = ny;
+      };
+    }
+
+    function movementTick() {
+      var len = particles.length;
+      var dead = max_particles - len;
+      for (var i = 0; i < dead && i < max_generation_per_frame; i++) {
+        particles.push(new Particle());
+      }
+
+      now = Date.now();
+      dt = last - now;
+      dt /= 1000;
+      last = now;
+
+      particles.forEach(function (p) {
+        p.move(dt);
+      });
+    }
+
+    function tick() {
+      ctx.clearRect(0, 0, width, height);
+      particles.forEach(function (p) {
+        p.draw();
+      });
+      requestAnimationFrame(tick);
+    }
+
+    setInterval(movementTick, 8);
+    tick();
+  })('loader');
+</script>
+ 
+</body>
+
+</html>
